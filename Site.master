@@ -1,0 +1,48 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="SiteMaster" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kumari Cinemas Management</title>
+    <link href="~/Styles/site.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="shell">
+            <header class="topbar">
+                <div class="topbar-inner">
+                    <div class="brand-row">
+                        <a class="brandmark" href="Default.aspx">
+                            <span class="brandmark-badge">KC</span>
+                            <span class="brandmark-copy">
+                                <strong>Kumari Cinemas</strong>
+                                <small>Cinema Operations Portal</small>
+                            </span>
+                        </a>
+                    </div>
+
+                    <div class="nav-shell">
+                        <nav class="top-nav">
+                            <a href="Default.aspx">Home</a>
+                            <a href="MovieDetails.aspx">Movies</a>
+                            <a href="CustomerDetails.aspx">Customers</a>
+                            <a href="TheatreHallDetails.aspx">Theatres &amp; Halls</a>
+                            <a href="ShowtimeDetails.aspx">Showtimes</a>
+                            <a href="TicketDetails.aspx">Bookings</a>
+                            <a href="UserTicket.aspx">User Ticket</a>
+                            <a href="TheatreCityHallMovie.aspx">Hall Movie</a>
+                            <a href="MovieTheatreCityHallOccupancy.aspx">Occupancy</a>
+                        </nav>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main-content content-frame">
+                <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+            </main>
+        </div>
+    </form>
+</body>
+</html>
